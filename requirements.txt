@@ -1,0 +1,15 @@
+# Core numerical and scientific computing
+numpy>=1.23,<3.0
+scipy>=1.9,<2.0
+
+# Deep learning
+torch>=2.0,<3.0
+
+# Machine learning utilities and evaluation
+scikit-learn>=1.2,<2.0
+
+# MATLAB v7.3 file loading
+mat73>=0.60,<1.0
+
+# Visualization
+matplotlib>=3.6,<4.0
